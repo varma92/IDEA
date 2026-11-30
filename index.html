@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#6650a4">
+  <meta name="description" content="IDEA ERP Lite project and daily site reporting app">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>IDEA ERP Lite</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <main id="loginView" class="login-view">
+    <section class="login-card">
+      <img class="brand-logo" src="assets/idea-logo.png" alt="IDEA">
+      <p class="eyebrow">PROJECT OPERATIONS</p>
+      <h1>Welcome back</h1>
+      <p class="muted">Sign in with your ERP Lite account.</p>
+      <form id="loginForm" class="stack">
+        <label>Login ID<input id="username" name="username" autocomplete="username" required></label>
+        <label>Password<div class="password-input"><input id="password" name="password" type="password" autocomplete="current-password" required><button id="togglePassword" type="button" class="icon-button" aria-label="Show password">◉</button></div></label>
+        <label class="remember"><input id="rememberLogin" type="checkbox"> Remember Login ID on this device</label>
+        <button class="button primary full" type="submit">Sign in</button>
+        <p id="loginMessage" class="notice" role="status"></p>
+      </form>
+    </section>
+    <p class="login-foot muted">IDEA ERP Lite · secure project workspace</p>
+  </main>
+
+  <div id="appView" class="app-view" hidden>
+    <header class="topbar">
+      <button id="menuToggle" class="icon-button menu-toggle" aria-label="Open menu">☰</button>
+      <img class="header-logo" src="assets/idea-logo.png" alt="IDEA ERP Lite">
+      <span class="topbar-spacer"></span>
+      <span id="userBadge" class="user-badge"></span>
+      <button id="changePasswordButton" class="button quiet">Change password</button>
+      <button id="logoutButton" class="button quiet">Log out</button>
+    </header>
+    <div class="app-layout">
+      <aside id="sideNav" class="side-nav">
+        <div class="nav-user"><span class="avatar">IE</span><span><b id="navUsername"></b><small id="navRole"></small></span></div>
+        <nav id="navigation" aria-label="Application navigation">
+          <button data-page="dashboard" class="nav-item active">▦ <span>Dashboard</span></button>
+          <button data-page="report" class="nav-item">＋ <span>Daily Report</span></button>
+          <button data-page="tasks" class="nav-item">☷ <span>Task Schedules</span></button>
+          <button data-page="parties" class="nav-item">♙ <span>Party Library</span></button>
+          <button data-page="workforce" class="nav-item">♟ <span>Workforce Library</span></button>
+          <button data-page="materials" class="nav-item">▤ <span>Material Library</span></button>
+          <button data-page="summaries" class="nav-item">▥ <span>Project Summaries</span></button>
+          <div id="adminNavGroup" class="nav-group" hidden>
+            <span class="nav-label">ADMINISTRATION</span>
+            <button data-page="management" class="nav-item">⚙ <span>Admin Management</span></button>
+            <button data-page="area" class="nav-item">▱ <span>Area Statement</span></button>
+          </div>
+        </nav>
+        <div class="nav-bottom"><span class="status-dot"></span> Connected to ERP service</div>
+      </aside>
+      <button id="navScrim" class="nav-scrim" aria-label="Close menu" hidden></button>
+      <main id="content" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <dialog id="modal" class="modal"><form method="dialog" class="modal-card" id="modalForm"><header class="modal-head"><div><p id="modalEyebrow" class="eyebrow"></p><h2 id="modalTitle"></h2></div><button class="icon-button" value="cancel" aria-label="Close">×</button></header><div id="modalBody"></div><footer id="modalFoot" class="modal-foot"></footer></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

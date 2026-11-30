@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full bg-slate-100 embedded">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — AP Area Statement (G.O.Ms.No.161)</title>
+  
+  <style>
+    /* Android WebView fallback: keep the drawing visible even if remote styles fail to load. */
+    #plan { display:block; width:100%; height:430px; min-height:430px; }
+    :root{--font-primary:"Roboto","Noto Sans",Arial,sans-serif;--text-primary:#101828;--text-secondary:#475467;--text-muted:#667085;--text-accent:#175cd3;--text-success:#067647}
+    html,body{margin:0;min-height:100%;font-family:var(--font-primary);font-size:14px;line-height:1.45;color:#17202a;background:#f1f5f9;-webkit-font-smoothing:antialiased}
+    body{display:block}
+    .main-content-wrapper{min-height:100vh;overflow-y:auto;background:#f8fafc}
+    .print-container{box-sizing:border-box;width:100%;max-width:1280px;margin:0 auto;padding:16px}
+    .main-content-wrapper>main>.grid{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:18px}
+    .main-content-wrapper section{min-width:0}
+    .bg-white{background:#fff}.bg-slate-50{background:#f8fafc}.bg-slate-100{background:#f1f5f9}
+    .rounded-2xl{border-radius:16px}.rounded-xl{border-radius:12px}.rounded-lg{border-radius:9px}
+    .border{border:1px solid #e2e8f0}.shadow-sm{box-shadow:0 2px 8px #10182812}
+    .p-4{padding:16px}.p-5{padding:18px}.p-6{padding:20px}.px-5{padding-left:18px;padding-right:18px}.py-3{padding-top:12px;padding-bottom:12px}
+    .grid{display:grid}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.gap-3{gap:10px}.gap-4{gap:12px}
+    .flex{display:flex}.flex-col{flex-direction:column}.flex-1{flex:1}.flex-grow{flex-grow:1}.items-center{align-items:center}.items-start{align-items:flex-start}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.gap-2{gap:8px}.gap-3{gap:10px}
+    .w-full{width:100%}.max-w-7xl{max-width:1280px}.mx-auto{margin-left:auto;margin-right:auto}.mt-1{margin-top:4px}.mt-4{margin-top:14px}.mb-3{margin-bottom:12px}
+    .text-xs{font-size:12px}.text-sm{font-size:14px}.text-base{font-size:14px}.text-lg{font-size:18px}.text-xl{font-size:20px}.text-2xl{font-size:22px}.text-3xl{font-size:24px}
+    .font-normal{font-weight:400}.font-medium{font-weight:500}.font-semibold{font-weight:600}.font-bold{font-weight:700}.font-extrabold,.font-black{font-weight:800}
+    .leading-tight{line-height:1.3}.leading-relaxed{line-height:1.5}
+    .primary-title{font-size:22px;line-height:1.25;font-weight:750;letter-spacing:-.35px;color:var(--text-primary)}
+    .section-title{font-size:16px;line-height:1.35;font-weight:700;letter-spacing:-.1px;color:var(--text-primary)}
+    .info-text{font-size:12px;line-height:1.5;font-weight:400;color:var(--text-secondary)}
+    .unit-suffix,.metric-suffix{font-size:11px;line-height:1.35;font-weight:500;color:var(--text-muted)}
+    .metric-label{font-size:11px;line-height:1.3;font-weight:650;letter-spacing:.055em;text-transform:uppercase;color:var(--text-muted)}
+    .metric-value{font-size:18px;line-height:1.3;font-weight:750;letter-spacing:-.2px;color:var(--text-primary);font-variant-numeric:tabular-nums}
+    .highlight-text{font-weight:700;color:var(--text-accent)}
+    .font-mono{font-family:var(--font-primary);font-variant-numeric:tabular-nums}
+    [class~="text-[10px]"]{font-size:11px!important;line-height:1.35}
+    [class~="text-[11px]"]{font-size:12px!important;line-height:1.4}
+    .metric-label,.metric-suffix{font-size:11px!important;line-height:1.35}
+    .text-slate-900{color:#101828}.text-slate-800{color:#1d2939}.text-slate-600{color:#475467}.text-slate-500{color:#667085}.text-slate-400{color:#98a2b3}.text-blue-400{color:#528bff}.text-blue-600{color:#2563eb}.text-blue-700{color:#175cd3}.text-emerald-600{color:#079455}.text-emerald-700{color:#047857}.text-emerald-800{color:#05603a}.text-white{color:#fff}
+    input,select,button{font:inherit}input,select{box-sizing:border-box;max-width:100%;border:1px solid #d0d5dd;border-radius:8px;padding:9px 10px;background:#f8fafc;color:#17202a}button{cursor:pointer}
+    table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #eaecf0;font-size:12px;vertical-align:top}th{color:#475467;background:#f8fafc}
+    #status{margin-top:12px;padding:11px;border:1px solid #abefc6;border-radius:10px;background:#ecfdf3;color:#067647;font-size:12px}
+    .a4-drawing-box{min-width:0}.a4-svg-container{display:flex;align-items:center;justify-content:center;width:100%;min-height:0;padding:8px;box-sizing:border-box;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+    .a4-drawing-box svg{display:block;width:100%;height:430px;max-width:100%}.page-1-content,.page-2-content{display:block}.space-y-6>*+*{margin-top:16px}
+    .plot-dimensions-card{padding:20px;border:1px solid #e4e7ec;border-radius:18px;background:#fff;box-shadow:0 6px 20px #1018280c}
+    .plot-dimensions-card{padding:14px!important}
+    .plot-dimensions-card h2{margin:0}
+    .plot-dimensions-card label{display:block;margin:0 0 4px;color:var(--text-secondary);font-size:11px;font-weight:600;line-height:1.3}
+    .plot-dimensions-card input,.plot-dimensions-card select{width:100%;height:34px;min-height:34px;padding:6px 9px;border:1px solid #d0d5dd;border-radius:8px;background:#f8fafc;color:#101828;font-size:12px;outline:none;transition:border-color .15s ease,box-shadow .15s ease,background .15s ease}
+    .plot-dimensions-card input:focus,.plot-dimensions-card select:focus{background:#fff;border-color:#528bff;box-shadow:0 0 0 3px #2e90fa20}
+    .plot-dimensions-card select{font-size:12px}
+    .plot-dimensions-card .grid{column-gap:8px;row-gap:8px}
+    .plot-dimensions-card .space-y-4>*+*{margin-top:10px}
+    .plot-dimensions-card .space-y-3>*+*{margin-top:8px}
+    .plot-dimensions-card .space-y-2>*+*{margin-top:5px}
+    .plot-dimensions-card #tdrOptions{padding:9px!important}
+    .plot-dimensions-card .pt-2{margin-top:9px;padding-top:9px;border-top:1px solid #eaecf0}
+    #btnUnitFt,#btnUnitM{min-height:26px;padding:3px 9px;border:0;border-radius:7px;font-size:11px;font-weight:700}
+    .form-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:10px}
+    .calculate-button,.reset-button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:38px;margin-top:0;padding:8px 11px;border:0;border-radius:9px;font-size:11px;font-weight:750;letter-spacing:.25px;transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+    .calculate-button{width:100%;background:linear-gradient(135deg,#2563eb,#175cd3);color:#fff;box-shadow:0 4px 10px #175cd32b}
+    .reset-button{background:#f2f4f7;color:#475467;border:1px solid #d0d5dd}
+    .calculate-button::before{content:"∑";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border:1.5px solid #ffffffa8;border-radius:50%;font-size:12px;font-weight:800}
+    .calculate-button:hover{filter:brightness(1.05);box-shadow:0 8px 18px #175cd344}
+    .calculate-button:active{transform:translateY(1px);box-shadow:0 3px 8px #175cd333}
+    .calculate-button:focus-visible{outline:3px solid #84adff;outline-offset:3px}
+    .plot-dimensions-card .unitLabel,#unitHeaderLabel{font-size:12px;line-height:1.3;font-weight:500;color:var(--text-muted)}
+    .plot-dimensions-card .text-blue-900{color:#1849a9}
+    #status{font-size:12px;line-height:1.5;font-weight:500}
+    #status span{font-size:12px;line-height:1.5}
+    .main-content-wrapper h2{font-size:16px;line-height:1.35;font-weight:700;color:var(--text-primary)}
+    .page-1-content .grid>div>span:first-child{font-size:11px;line-height:1.35;font-weight:650;letter-spacing:.05em;text-transform:uppercase;color:var(--text-muted)}
+    #plotArea,#height,#footprint,#tdrArea{font-size:18px;line-height:1.3;font-weight:750;letter-spacing:-.2px;font-variant-numeric:tabular-nums}
+    #height{color:var(--text-accent)}#tdrArea{color:var(--text-success)}
+    #plotAreaSub,#heightSub,#footprintSub,#tdrAreaSub{font-size:11px;line-height:1.4;font-weight:500;color:var(--text-muted)}
+    #detail th{font-size:11px;line-height:1.3;font-weight:600;color:var(--text-secondary);padding:6px 8px!important}
+    #detail td{font-size:12px;line-height:1.35;font-weight:400;color:#344054;padding:6px 8px!important}
+    #detailTable{width:100%;table-layout:fixed}
+    #detail th{width:32%;}
+    #detail td strong,#drawingSummary td strong{font-size:13px;font-weight:700;color:var(--text-primary)}
+    #detail .text-blue-600,#detail .text-blue-900{font-weight:700;color:var(--text-accent)}
+    #detail .text-emerald-700,#detail .text-emerald-800{font-weight:700;color:var(--text-success)}
+    #drawingSummary td{font-size:12px;line-height:1.45;font-weight:500;color:#344054}
+    #drawingSummary td:first-child,#drawingSummary td:nth-child(3){font-size:11px;line-height:1.4;font-weight:650;color:var(--text-secondary)}
+    #drawingSummary .text-\[10px\]{font-size:11px}
+    .print-header .text-2xl,.print-header .text-3xl{font-size:20px;line-height:1.25;font-weight:750}
+    .print-footer{font-size:10px;line-height:1.35;color:var(--text-muted)}
+    .key-metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+    .key-metrics-grid>.metric-card{min-width:0;padding:10px}
+    .key-metrics-grid .metric-label{font-size:10px;line-height:1.2;letter-spacing:.04em}
+    .key-metrics-grid .metric-value{font-size:clamp(12px,1.25vw,18px);line-height:1.25;overflow-wrap:anywhere}
+    .key-metrics-grid .metric-suffix{font-size:9px;line-height:1.25}
+    .report-section-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:nowrap}
+    .report-section-header .section-title{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .report-section-header .report-badge{flex:0 0 auto;white-space:nowrap}
+    .rule-mode-row th,.rule-mode-row td{vertical-align:middle;line-height:1.4}
+    #detail .tdr-hatch-cell{background-color:#f0fdf4!important;border-left:1px solid #86efac!important;border-right:1px solid #86efac!important}
+    #detail .tdr-hatch-top{border-top:1px solid #86efac!important}
+    #detail .tdr-hatch-bottom{border-bottom:1px solid #86efac!important}
+    .print-footer{min-height:34px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-top:1px solid #cbd5e1;padding:5px 0 0}
+    .print-footer-note{align-self:flex-end}
+    .print-footer-brand{display:flex;flex-direction:column;align-items:flex-end;justify-content:flex-end;gap:3px;white-space:nowrap}
+    .print-footer-bars{display:flex;gap:4px;height:4px}
+    .print-footer-bars span{display:block;width:24px;height:4px;border-radius:999px}
+    .print-footer-bars span:nth-child(1){background:#F15A24}.print-footer-bars span:nth-child(2){background:#00AEEF}.print-footer-bars span:nth-child(3){background:#FDB913}.print-footer-bars span:nth-child(4){background:#EC008C}
+    .print-footer-tagline{font-size:8px;line-height:1;font-weight:700;color:#222}
+    .cost-open-button{width:100%;min-height:36px;margin-top:8px;padding:8px 10px;border:1px solid #d0d5dd;border-radius:9px;background:#f8fafc;color:#175cd3;font-size:11px;font-weight:700}
+    .cost-screen-panel{margin-top:12px;padding:12px;background:#fff;border:1px solid #d0d5dd;border-radius:12px;box-shadow:0 3px 12px #1018280a}
+    .cost-screen-panel h3{margin:0 0 9px;font-size:14px;color:#101828}
+    .cost-screen-panel h4{margin:0 0 8px;font-size:12px;color:#344054}
+    .cost-screen-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .cost-field{min-width:0}
+    .cost-field label{display:block;margin:0 0 3px;font-size:10px;line-height:1.25;font-weight:600;color:#475467}
+    .cost-field input{width:100%;height:32px;min-height:32px;padding:5px 7px;font-size:11px}
+    .cost-results{margin-top:10px;border-top:1px solid #eaecf0;padding-top:7px}
+    .cost-result-row{display:flex;justify-content:space-between;gap:8px;padding:4px 0;font-size:10px;color:#475467}
+    .cost-result-row strong{text-align:right;color:#101828;font-variant-numeric:tabular-nums}
+    .cost-tdr-card{margin-top:10px;padding:9px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:9px}
+    .cost-tdr-card[hidden]{display:none!important}
+    .cost-tdr-toggle{margin-top:8px;padding:6px 8px;border:1px solid #a7f3d0;border-radius:7px;background:#ecfdf5;color:#067647;font-size:10px;font-weight:700}
+    .cost-scenarios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:6px;margin-top:10px}
+    .cost-scenario{min-width:0;padding:7px;border:1px solid #e4e7ec;border-radius:8px;background:#f9fafb}
+    .cost-scenario-title{margin-bottom:5px;font-size:10px;font-weight:700;color:#344054}
+    .cost-scenario .cost-field label{min-height:24px}
+    .cost-scenario-result{margin-top:5px;font-size:9px;line-height:1.35;color:#667085}
+    .cost-scenario-result strong{display:block;color:#101828;font-size:10px;overflow-wrap:anywhere}
+    .cost-scenario-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
+    .cost-scenario-mode{width:100%;margin:5px 0 7px;padding:6px;border:1px solid #d0d5dd;border-radius:7px;background:#fff;color:#344054;font-size:10px}
+    .cost-scenario-remove,.cost-add-scenario{border:1px solid #d0d5dd;border-radius:7px;background:#fff;color:#344054;padding:5px 8px;font-size:10px;font-weight:650}
+    .cost-add-scenario{margin-top:8px;color:#175cd3;border-color:#b2ddff;background:#eff8ff}
+    .cost-print-card{margin-top:8px;padding:8px;border:1px solid #cbd5e1;border-radius:9px;background:#fff;break-inside:avoid;page-break-inside:avoid}
+    .cost-print-card .cost-print-section-title{margin:0 0 5px}
+    .cost-print-card .cost-print-summary{margin:0}
+    .cost-print-card--highlight{border-color:#b2ddff;background:#f5faff}
+    .cost-screen-panel [hidden]{display:none!important}
+    .page-3-content{display:none}
+    .cost-print-summary{width:100%;border-collapse:collapse;table-layout:fixed}
+    .cost-print-summary th,.cost-print-summary td{padding:7px 8px;border-bottom:1px solid #d0d5dd;text-align:left;font-size:11px;line-height:1.3}
+    .cost-print-summary th{background:#f2f4f7;color:#344054;font-weight:700}
+    .cost-print-summary td:last-child,.cost-print-summary th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+    .cost-print-scenarios th:not(:first-child),.cost-print-scenarios td:not(:first-child){text-align:right}
+    .cost-print-section-title{margin:12px 0 5px;font-size:14px;font-weight:750;color:#101828}
+    .cost-print-callout{margin-top:8px;padding:8px 10px;border:1px solid #d0d5dd;border-radius:8px;background:#f8fafc;font-size:11px}
+    .cost-print-callout strong{color:#175cd3}
+    .hidden{display:none!important}.no-print{}
+    @media(min-width:900px){.main-content-wrapper>main>.grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}.main-content-wrapper>main>.grid>section:first-child{grid-column:span 4}.main-content-wrapper>main>.grid>section:last-child{grid-column:span 8}}
+    @media screen and (max-width:480px){.key-metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.print-container{padding:10px}.a4-drawing-box svg{height:390px}.p-5,.p-6{padding:13px}th,td{padding:7px;font-size:11px}}
+    .pattern-hatch {
+      background-color: #f8fafc;
+      background-image: repeating-linear-gradient(45deg, #cbd5e1 0, #cbd5e1 1px, transparent 0, transparent 50%);
+      background-size: 10px 10px;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+    @page { 
+      size: A4 portrait; 
+      margin: 8mm 8.5mm; 
+    }
+    @media print {
+      html, body { 
+        height: auto !important; 
+        overflow: visible !important; 
+        background: #ffffff !important; 
+        color: #000000 !important; 
+        font-size: 11px !important; 
+      }
+      .no-print { display: none !important; }
+      .print\:flex { display: flex !important; }
+      .flex { display: block !important; height: auto !important; }
+      .overflow-hidden { overflow: visible !important; }
+      .main-content-wrapper { 
+        margin-left: 0 !important; 
+        padding: 0 !important; 
+        background: #ffffff !important; 
+        height: auto !important; 
+        overflow: visible !important; 
+      }
+      .print-container { 
+        padding: 0 !important; 
+        margin: 0 !important; 
+        width: 100% !important; 
+        max-width: none !important; 
+        height: auto !important; 
+      }
+      
+      /* Strict Page Containers with Fixed Bottom Footer Positioning */
+      .page-1-content { 
+        page-break-after: always !important; 
+        break-after: page !important; 
+        height: 275mm !important;
+        max-height: 275mm !important;
+        position: relative !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        padding-bottom: 3.5mm !important;
+      }
+     .page-2-content { 
+    page-break-before: always !important; 
+    break-before: page !important; 
+    height: 275mm !important;
+    position: relative !important;
+    box-sizing: border-box !important;
+    padding-left: 2mm !important;
+    padding-right: 2mm !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    padding-bottom: 3.5mm !important;
+  }
+      .page-3-content{display:block!important;page-break-before:always!important;break-before:page!important;height:275mm!important;max-height:275mm!important;position:relative!important;box-sizing:border-box!important;padding-bottom:3.5mm!important}
+      .print\:block{display:block!important}
+      .page-3-content .cost-print-content{padding-top:0}
+      .page-3-content .cost-print-summary th,.page-3-content .cost-print-summary td{font-size:10px!important;padding:5px 7px!important;line-height:1.25!important}
+      .page-3-content .cost-print-section-title{font-size:12px!important;margin:9px 0 4px!important}
+      .page-3-content .cost-print-callout{font-size:10px!important;margin-top:6px!important;padding:6px 8px!important}
+      .page-3-content .cost-print-card{padding:6px!important;margin-top:6px!important;border-radius:6px!important;background:#fff!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+      .page-3-content .cost-print-card--highlight{background:#f5faff!important}
+      
+      .print-footer {
+        position: absolute !important;
+        bottom: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        height: 3mm !important;
+        min-height: 3mm !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        box-sizing: border-box !important;
+        padding: 0 !important;
+        border-top: 1px solid #aeb8c5 !important;
+      }
+      .print-header{border-bottom:2px solid #64748b!important;padding-bottom:3mm!important;margin-bottom:3mm!important}
+      .page-2-content .a4-drawing-box{margin-top:5.5mm!important}
+      .key-metrics-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important}
+      .key-metrics-grid>.metric-card{padding:7px!important;border-color:#cbd5e1!important;box-shadow:none!important}
+      .key-metrics-grid .metric-label{font-size:10px!important;line-height:1.2!important}
+      .key-metrics-grid .metric-value{font-size:16px!important;line-height:1.25!important}
+      .key-metrics-grid .metric-suffix{font-size:9.5px!important;line-height:1.2!important}
+      .report-section-header{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;gap:6px!important}
+      .report-section-header .section-title{font-size:12px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+      .report-section-header .report-badge{font-size:9px!important;white-space:nowrap!important}
+      #detail th{font-size:11px!important;line-height:1.25!important;padding:5px 6px!important}
+      #detail td{font-size:12px!important;line-height:1.25!important;padding:5px 6px!important}
+      #detail td strong{font-size:12px!important;line-height:1.25!important}
+      #detail .tdr-hatch-cell{background-color:#ecfdf5!important;background-image:none!important;border-left:0!important;border-right:0!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+      #detail .tdr-hatch-top,#detail .tdr-hatch-bottom{border-top:0!important;border-bottom:0!important}
+      .print-footer-note{align-self:center!important;font-size:5.5px!important;line-height:1!important}
+      .print-footer-brand{align-items:flex-end!important;justify-content:center!important;gap:1px!important}
+      .print-footer-bars{height:1.5px!important;gap:1.5px!important}
+      .print-footer-bars span{width:13px!important;height:1.5px!important}
+      .print-footer-tagline{font-size:5.5px!important;line-height:1!important}
+      
+      .card-box { border: 1px solid #cbd5e1 !important; box-shadow: none !important; margin-bottom: 0 !important; }
+     /* Expand SVG drawing box in print mode */
+  .a4-drawing-box { 
+    width: 100% !important; 
+    max-width: 100% !important;
+    height: auto !important;
+    max-height: 258mm !important;
+    box-sizing: border-box !important;
+    margin: 0 auto !important; 
+    padding: 5mm !important;
+    flex: none !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+      .a4-svg-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    flex: 0 0 170mm !important;
+    height: 170mm !important;
+    min-height: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    padding: 4px !important;
+  }
+      .a4-drawing-box svg { 
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: 170mm !important;
+    margin: 0 auto !important; 
+    display: block !important; 
+  }
+}
+  </style>
+</head>
+<body class="h-full text-slate-800 font-sans antialiased bg-slate-100 flex flex-col">
+
+  <div id="sidebarBackdrop" onclick="toggleSidebar()" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+
+  <div class="flex h-screen overflow-hidden">
+    <div class="flex-1 flex flex-col h-screen overflow-y-auto main-content-wrapper bg-slate-50">
+      
+      <main class="flex-grow p-4 sm:p-6 lg:p-8 space-y-6 max-w-7xl mx-auto w-full print-container">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          
+          <!-- Input Form Panel -->
+          <section class="lg:col-span-4 space-y-5 no-print">
+            <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 space-y-4 plot-dimensions-card">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <h2 class="text-sm font-bold text-slate-900 flex items-center gap-2 section-title">
+                  <i class="fa-solid fa-ruler-combined text-blue-600"></i> Plot Dimensions (<span id="unitHeaderLabel">ft</span>)
+                </h2>
+                <div class="flex items-center bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+                  <button id="btnUnitFt" onclick="setDimensionUnit('ft')" class="px-2.5 py-1 text-[11px] font-bold rounded-md transition-all bg-white text-blue-600 shadow-sm">Ft</button>
+                  <button id="btnUnitM" onclick="setDimensionUnit('m')" class="px-2.5 py-1 text-[11px] font-bold rounded-md transition-all text-slate-500 hover:text-slate-900">m</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="front" class="block text-xs font-semibold text-slate-600 mb-1">East Side (<span class="unitLabel unit-suffix">ft</span>)</label>
+                  <input id="front" type="number" min="0" step="0.01" value="70" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 font-mono focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                </div>
+                <div>
+                  <label for="rear" class="block text-xs font-semibold text-slate-600 mb-1">West Side (<span class="unitLabel unit-suffix">ft</span>)</label>
+                  <input id="rear" type="number" min="0" step="0.01" value="70" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 font-mono focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                </div>
+                <div>
+                  <label for="left" class="block text-xs font-semibold text-slate-600 mb-1">North Side (<span class="unitLabel unit-suffix">ft</span>)</label>
+                  <input id="left" type="number" min="0" step="0.01" value="80" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 font-mono focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                </div>
+                <div>
+                  <label for="right" class="block text-xs font-semibold text-slate-600 mb-1">South Side (<span class="unitLabel unit-suffix">ft</span>)</label>
+                  <input id="right" type="number" min="0" step="0.01" value="80" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-sm text-slate-900 font-mono focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                </div>
+              </div>
+
+              <div class="pt-2 border-t border-slate-100 space-y-3">
+                <div>
+                  <label for="road" class="block text-xs font-semibold text-slate-600 mb-1">Road Width (Existing / Masterplan)</label>
+                  <select id="road" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                    <option value="9">9 m / 29.53 Ft</option>
+                    <option value="10">10 m / 32.81 Ft</option>
+                    <option value="12" selected>12 m / 39.37 Ft</option>
+                    <option value="15">15 m / 49.21 Ft</option>
+                    <option value="18">18 m / 59.06 Ft</option>
+                    <option value="24">24 m / 78.74 Ft</option>
+                    <option value="30">30 m / 98.43 Ft</option>
+                    <option value="36">36 m / 118.11 Ft</option>
+                  </select>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div>
+                    <label for="roadSide" class="block text-xs font-semibold text-slate-600 mb-1">Road Abutting Side</label>
+                    <select id="roadSide" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                      <option value="east">East Side</option>
+                      <option value="west">West Side</option>
+                      <option value="north" selected>North Side</option>
+                      <option value="south">South Side</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="roads" class="block text-xs font-semibold text-slate-600 mb-1">Abutting Roads</label>
+                    <select id="roads" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                      <option value="1" selected>Single road</option>
+                      <option value="2">2+ roads / Corner</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-2 border-t border-slate-100 space-y-3">
+                <div>
+                  <label for="mode" class="block text-xs font-semibold text-slate-600 mb-1">Calculation Rule Mode</label>
+                  <select id="mode" onchange="toggleTdrOptions()" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-blue-700 font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                    <option value="standard">Standard (Rule 57 / Table-17)</option>
+                    <option value="tdr" selected>TDR (Rule 167 Relaxation)</option>
+                    <option value="compare">Compare Standard vs TDR</option>
+                  </select>
+                </div>
+
+                <div id="tdrOptions" class="p-3 bg-blue-50/70 border border-blue-100 rounded-xl space-y-2">
+                  <label for="tdrFloors" class="block text-xs font-semibold text-blue-900">Additional Floors with TDR</label>
+                  <select id="tdrFloors" class="w-full h-8 px-2.5 bg-white border border-blue-200 rounded-lg text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="0" selected>No addl. floors (Setback area relaxation only)</option>
+                    <option value="1">1 Additional Floor</option>
+                    <option value="2">2 Additional Floors</option>
+                  </select>
+                 </div>
+
+                <div>
+                  <label for="geometry" class="block text-xs font-semibold text-slate-600 mb-1">Plot Geometry Model</label>
+                  <select id="geometry" class="w-full h-9 px-3 bg-slate-50 border border-slate-200 rounded-lg text-xs text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                    <option value="rect" selected>Rectangle / Near-Rectangle</option>
+                    <option value="irregular">Irregular 4-sided Plot</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" onclick="calculate()" class="calculate-button">Calculate Area Statement</button>
+                <button type="button" onclick="resetPlotDimensions()" class="reset-button">Reset</button>
+              </div>
+              <button type="button" class="cost-open-button" onclick="toggleProjectCost()">Project Cost &amp; Revenue Estimate</button>
+            </div>
+
+            <div id="projectCostPanel" class="cost-screen-panel no-print" hidden>
+              <h3>Project Cost Calculation</h3>
+              <div class="cost-screen-grid">
+                <div class="cost-field"><label for="costPlotSqYds">Gross Plot Area (Sq. Yds)</label><input id="costPlotSqYds" type="number" readonly value="0.00"></div>
+                <div class="cost-field"><label for="costPerSqYd">Land Cost Per Sq. Yd (₹)</label><input id="costPerSqYd" type="number" min="0" value="25000" oninput="calculateProjectCosts()"></div>
+                <div class="cost-field"><label for="costFootprintSqFt">Buildable Footprint (Sq. Ft)</label><input id="costFootprintSqFt" type="number" readonly value="0.00"></div>
+                <div class="cost-field"><label for="numFloors">Construction Floors</label><input id="numFloors" type="number" min="1" value="3" oninput="projectCostFloorsCustomized=true;calculate()"></div>
+                <div class="cost-field"><label for="totalBuiltUpArea">Total Built-up Area (Sq. Ft)</label><input id="totalBuiltUpArea" type="number" readonly value="0.00"></div>
+                <div class="cost-field"><label for="costPerSqFt">Construction Cost Per Sq. Ft (₹)</label><input id="costPerSqFt" type="number" min="0" value="2000" oninput="calculateProjectCosts()"></div>
+              </div>
+              <div class="cost-results">
+                <div class="cost-result-row"><span>Total Land Valuation</span><strong id="totalLandCost">₹ 0</strong></div>
+                <div class="cost-result-row"><span>Total Construction Cost</span><strong id="totalConstCost">₹ 0</strong></div>
+                <div class="cost-result-row"><span>Estimated Total Project Cost</span><strong id="summaryTotalProjectCost">₹ 0</strong></div>
+              </div>
+              <button type="button" class="cost-tdr-toggle" onclick="toggleTdrPurchaseSection()">Add TDR Purchase Cost</button>
+              <div id="tdrPurchaseCard" class="cost-tdr-card" hidden>
+                <h4>TDR Purchase Cost</h4>
+                <div class="cost-screen-grid">
+                  <div class="cost-field"><label for="reqTdrAreaSqYds">Required TDR Area (Sq. Yds)</label><input id="reqTdrAreaSqYds" type="number" min="0" step="0.1" value="0" oninput="calculateProjectCosts()"></div>
+                  <div class="cost-field"><label for="tdrRatePerSqYd">TDR Value Per Sq. Yd (₹)</label><input id="tdrRatePerSqYd" type="number" min="0" value="5000" oninput="calculateProjectCosts()"></div>
+                </div>
+                <div class="cost-result-row"><span>Total TDR Purchase Cost</span><strong id="totalTdrPurchaseCost">₹ 0</strong></div>
+              </div>
+              <div class="cost-results">
+                <h4>Revenue &amp; Profit/Loss Comparison</h4>
+                <div id="costScenarios" class="cost-scenarios"></div>
+                <button type="button" class="cost-add-scenario" onclick="addSaleScenario()"><i class="fa-solid fa-plus"></i> Add comparison</button>
+              </div>
+            </div>
+
+            <div id="status" class="p-3 rounded-xl border bg-emerald-50 text-emerald-800 border-emerald-200/80 text-xs font-medium flex items-center gap-2.5 shadow-sm transition-all">
+              <i class="fa-solid fa-circle-check text-emerald-600 text-sm"></i>
+              <span>Enter dimensions & calculate.</span>
+            </div>
+
+            <div class="bg-slate-900 text-slate-300 rounded-2xl p-4 border border-slate-800 text-xs space-y-2">
+              <div class="flex items-center gap-2 text-blue-400 font-semibold">
+                <i class="fa-solid fa-book-bookmark"></i> G.O.Ms.No.161 Guidelines
+              </div>
+              <p class="leading-relaxed text-[11px] info-text">
+                <strong class="text-white">Table-17 (Rule 57):</strong> Governs minimum setbacks & permissible heights.<br>
+                <strong class="text-white">Rule 167:</strong> TDR additional built-up area & setback relaxation benefits.
+              </p>
+            </div>
+          </section>
+
+          <!-- Output Display & Architectural Drawing -->
+          <section class="lg:col-span-8 space-y-6">
+
+            <!-- PAGE 1 CONTENT -->
+            <div class="page-1-content space-y-6">
+
+              <!-- Print Header (Fixed at top - Company name font increased 2X) -->
+              <div class="print-header hidden print:flex items-center justify-between border-b border-slate-300 pb-2 mb-3 text-sm font-bold text-slate-900">
+                <div class="text-2xl sm:text-3xl font-black tracking-tight text-blue-900 primary-title">TKC Design &amp; Build Pvt.Ltd</div>
+                <div id="printDateStamp1" class="font-mono text-xs font-semibold text-slate-600">Date: 2026-11-02</div>
+              </div>
+
+              <!-- SECTION 1: Key Metric Cards -->
+              <div class="key-metrics-grid">
+                <div class="metric-card bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm hover:border-slate-300 transition-all">
+                  <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block metric-label">Plot Area</span>
+                  <div class="text-base sm:text-lg font-extrabold text-slate-900 mt-1 font-mono metric-value" id="plotArea">—</div>
+                  <span class="text-[10px] text-slate-500 mt-0.5 block metric-suffix" id="plotAreaSub">—</span>
+                </div>
+                
+                <div class="metric-card bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm hover:border-slate-300 transition-all">
+                  <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block metric-label">Permissible Height</span>
+                  <div class="text-lg sm:text-xl font-extrabold text-blue-600 mt-1 font-mono metric-value" id="height">—</div>
+                  <span class="text-[10px] text-slate-500 mt-0.5 block leading-tight metric-suffix" id="heightSub">—</span>
+                </div>
+                
+                <div class="metric-card bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm hover:border-slate-300 transition-all">
+                  <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block metric-label">Buildable Footprint</span>
+                  <div class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1 font-mono metric-value" id="footprint">—</div>
+                  <span class="text-[10px] text-slate-500 mt-0.5 block metric-suffix" id="footprintSub">Ground Coverage</span>
+                </div>
+                
+                <div class="metric-card bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm hover:border-slate-300 transition-all">
+                  <span class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider block metric-label">TDR Addl. Area</span>
+                  <div class="text-lg sm:text-xl font-extrabold text-emerald-600 mt-1 font-mono metric-value" id="tdrArea">—</div>
+                  <span class="text-[10px] text-slate-500 mt-0.5 block metric-suffix" id="tdrAreaSub">Rule 167 Benefit</span>
+                </div>
+              </div>
+
+              <!-- SECTION 2: Detailed Statutory Parameters Table -->
+              <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden card-box">
+                <div class="report-section-header px-5 py-3.5 border-b border-slate-100 flex items-center justify-between">
+                  <h2 class="text-sm font-bold text-slate-900 flex items-center gap-2 section-title">
+                    <i class="fa-solid fa-list-check text-blue-600"></i> Area Breakdown & Rule Compliance Summary
+                  </h2>
+                  <div class="flex items-center gap-2">
+                    <span class="report-badge text-[11px] bg-slate-100 text-slate-600 font-semibold px-2.5 py-0.5 rounded-full">Statutory Report</span>
+                  </div>
+                </div>
+                <div class="overflow-x-auto">
+                  <table id="detailTable" class="w-full text-left border-collapse text-xs sm:text-sm font-medium">
+                    <tbody id="detail" class="divide-y divide-slate-100">
+                      <!-- Dynamic details populated here -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Print Footer (Fixed absolutely at page bottom) -->
+              <div class="print-footer hidden print:flex border-t border-slate-200 text-[10px] text-slate-500 font-medium">
+                <div class="print-footer-note">Area calculations completed under AP Building Rules G.O.Ms.No.161.</div>
+                <div class="print-footer-brand" aria-label="Design. Build. Track. Deliver."><div class="print-footer-bars"><span></span><span></span><span></span><span></span></div><div class="print-footer-tagline">Design. Build. Track. Deliver.</div></div>
+               </div>
+            </div><!-- End Page 1 Content -->
+
+            <!-- PAGE 2 CONTENT -->
+            <div class="page-2-content space-y-4">
+
+              <!-- Print Header (Fixed at top - Company name font increased 2X) -->
+              <div class="print-header hidden print:flex items-center justify-between border-b border-slate-300 pb-2 mb-2 text-sm font-bold text-slate-900">
+                <div class="text-2xl sm:text-3xl font-black tracking-tight text-blue-900 primary-title">TKC Design &amp; Build Pvt.Ltd</div>
+                <div id="printDateStamp2" class="font-mono text-xs font-semibold text-slate-600">Date: 2026-11-02</div>
+              </div>
+
+              <!-- Architectural Drawing Container -->
+              <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 a4-drawing-box card-box">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
+                  <div>
+                    <h2 class="text-sm font-bold text-slate-900 flex items-center gap-2 section-title">
+                      <i class="fa-solid fa-map text-blue-600"></i> Site & Setback Diagram (A4 Layout)
+                    </h2>
+                    <p class="text-[11px] text-slate-500 mt-0.5 info-text">Scalable plot layout, setback crosshatch & buildable footprint</p>
+                  </div>
+                  <span class="text-[11px] font-mono text-slate-400 no-print">Dynamic Scale</span>
+                </div>
+
+                <div class="w-full bg-slate-50 rounded-xl border border-slate-200 p-2 sm:p-4 flex justify-center items-center a4-svg-container">
+                  <svg id="plan" width="794" height="980" viewBox="0 0 794 980" preserveAspectRatio="xMidYMid meet" class="w-full h-auto max-w-full drop-shadow-sm" aria-label="A4 site and setback drawing"></svg>
+                </div>
+
+                <div class="mt-4 border border-slate-200 rounded-xl overflow-hidden">
+                  <table class="w-full text-left text-xs sm:text-sm font-medium border-collapse">
+                    <thead class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                      <tr>
+                        <th class="p-2">Parameter</th>
+                        <th class="p-2 border-r border-slate-200">Value</th>
+                        <th class="p-2">Parameter</th>
+                        <th class="p-2">Value</th>
+                      </tr>
+                    </thead>
+                    <tbody id="drawingSummary" class="divide-y divide-slate-200/80 bg-white">
+                      <!-- Summary populated here -->
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Print Footer (Fixed absolutely at page bottom) -->
+              <div class="print-footer hidden print:flex border-t border-slate-200 text-[10px] text-slate-500 font-medium">
+                <div class="print-footer-note">Area calculations completed under AP Building Rules G.O.Ms.No.161.</div>
+                <div class="print-footer-brand" aria-label="Design. Build. Track. Deliver."><div class="print-footer-bars"><span></span><span></span><span></span><span></span></div><div class="print-footer-tagline">Design. Build. Track. Deliver.</div></div>
+              </div>
+            </div><!-- End Page 2 Content -->
+
+            <!-- PAGE 3: Project Cost, TDR and Revenue Comparison (Print only) -->
+            <div class="page-3-content hidden print:block">
+              <div class="print-header hidden print:flex items-center justify-between border-b border-slate-300 pb-2 mb-3 text-sm font-bold text-slate-900">
+                <div class="text-2xl sm:text-3xl font-black tracking-tight text-blue-900 primary-title">TKC Design &amp; Build Pvt.Ltd</div>
+                <div id="printDateStamp3" class="font-mono text-xs font-semibold text-slate-600">Date</div>
+              </div>
+              <div class="cost-print-content">
+                <h2 class="section-title">Project Cost, TDR &amp; Revenue Feasibility</h2>
+                <div class="cost-print-callout">Rule mode: <strong id="printCostRuleMode">—</strong> &nbsp;|&nbsp; Plot area: <strong id="printCostGrossPlot">—</strong> Sq. Yds &nbsp;|&nbsp; Buildable footprint: <strong id="printCostFootprint">—</strong> Sq. Ft</div>
+
+                <section class="cost-print-card">
+                  <h3 class="cost-print-section-title">Project Cost Breakdown</h3>
+                  <table class="cost-print-summary">
+                    <thead><tr><th>Cost item</th><th>Calculation basis</th><th>Estimated amount</th></tr></thead>
+                    <tbody>
+                      <tr><td>Land valuation</td><td><span id="printCostGrossPlotBasis">—</span> Sq. Yds × ₹<span id="printLandRate">—</span> / Sq. Yd</td><td id="printLandCost">—</td></tr>
+                      <tr><td>Construction estimate</td><td><span id="printCostBuiltup">—</span> Sq. Ft across <span id="printCostFloors">—</span> floors × ₹<span id="printConstructionRate">—</span> / Sq. Ft</td><td id="printConstructionCost">—</td></tr>
+                      <tr id="printTdrPurchaseRow"><td>TDR purchase cost</td><td><span id="printTdrPurchasedArea">—</span> Sq. Yds × ₹<span id="printTdrRate">—</span> / Sq. Yd</td><td id="printTdrCost">—</td></tr>
+                      <tr><td colspan="2"><strong>Estimated Total Project Cost</strong></td><td><strong id="printProjectCost">—</strong></td></tr>
+                    </tbody>
+                  </table>
+                </section>
+
+                <section class="cost-print-card cost-print-card--highlight">
+                  <h3 class="cost-print-section-title">TDR Calculation</h3>
+                  <table class="cost-print-summary">
+                    <tbody>
+                      <tr><th>Rule-based additional area</th><td><span id="printRuleTdrArea">—</span> Sq. Yds</td><th>Purchase area entered</th><td><span id="printTdrAreaEntered">—</span> Sq. Yds</td></tr>
+                      <tr><th>TDR unit rate</th><td>₹<span id="printTdrRateSummary">—</span> / Sq. Yd</td><th>Purchase cost</th><td><strong id="printTdrCostSummary">—</strong></td></tr>
+                    </tbody>
+                  </table>
+                </section>
+
+                <section class="cost-print-card">
+                  <h3 class="cost-print-section-title">Sale Value &amp; Profit/Loss Comparison</h3>
+                  <table class="cost-print-summary cost-print-scenarios">
+                    <thead><tr><th>Comparison</th><th>Building option</th><th>Sale price / Sq. Ft</th><th>Saleable area</th><th>Est. cost</th><th>Revenue</th><th>Net P/L</th></tr></thead>
+                    <tbody id="printSaleScenarios"></tbody>
+                  </table>
+                <p class="cost-print-callout">Profit/Loss is projected revenue minus the estimated cost for the selected building option. TDR options use their matching setback and floor configuration.</p>
+                </section>
+              </div>
+              <div class="print-footer hidden print:flex border-t border-slate-200 text-[10px] text-slate-500 font-medium">
+                <div class="print-footer-note">Area calculations completed under AP Building Rules G.O.Ms.No.161.</div>
+                <div class="print-footer-brand" aria-label="Design. Build. Track. Deliver."><div class="print-footer-bars"><span></span><span></span><span></span><span></span></div><div class="print-footer-tagline">Design. Build. Track. Deliver.</div></div>
+              </div>
+            </div>
+
+          </section>
+
+        </div>
+      </main>
+
+      <footer class="bg-white border-t border-slate-200 text-slate-500 py-4 text-xs no-print mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-1">
+          <p>Government of Andhra Pradesh &bull; Municipal Administration & Urban Development Department</p>
+          <p class="text-slate-400 text-[11px] info-text">AP Area Statement Module &bull; Compliant with G.O.Ms.No.161 dated 29-07-2026</p>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    const rules = [
+      { min: 0, max: 50, park: "—", options: [{ height: 7, roadType: "all", front: 1, side: 0 }] },
+      { min: 50, max: 100, park: "—", options: [{ height: 10, roadType: "all", front: 1, side: 0 }] },
+      { min: 100, max: 200, park: "Stilt", options: [{ height: 10, roadType: "all", front: 1, side: 0.75 }] },
+      { min: 200, max: 300, park: "Stilt", options: [{ height: 10, roadType: "all", front: 1.5, side: 1 }] },
+      { min: 300, max: 500, park: "Stilt", options: [{ height: 7, roadType: "all", front: 2.5, side: 1.5 }, { height: 12, roadType: "all", front: 3, side: 1.5 }] },
+      { min: 500, max: 750, park: "Stilt + 1 cellar", options: [{ height: 12, roadType: "all", front: 3, side: 2.5 }, { height: 15, roadType: "roadUpTo12", front: 3, side: 3 }, { height: 15, roadType: "roadAbove12", front: 4, side: 3 }] },
+      { min: 750, max: 1000, park: "Stilt + 1 cellar", options: [{ height: 12, roadType: "all", front: 3, side: 3 }, { height: 15, roadType: "roadUpTo12", front: 3, side: 3.5 }, { height: 15, roadType: "roadAbove12", front: 4, side: 3.5 }] },
+      { min: 1000, max: 1500, park: "Stilt + 2 cellars", options: [{ height: 12, roadType: "all", front: 3, side: 3.5 }, { height: 15, roadType: "roadUpTo12", front: 3, side: 4 }, { height: 15, roadType: "roadAbove12", front: 4, side: 4 }, { height: 18, roadType: "roadUpTo12", front: 3, side: 5 }, { height: 18, roadType: "road12to18", front: 3.5, side: 5 }, { height: 18, roadType: "road18to24", front: 4.5, side: 5 }, { height: 18, roadType: "roadAbove24", front: 5, side: 5 }] },
+      { min: 1500, max: 1e9, park: "Stilt + 2 or more cellars", options: [{ height: 12, roadType: "all", front: 3, side: 4.5 }, { height: 15, roadType: "roadUpTo12", front: 3, side: 5 }, { height: 15, roadType: "roadAbove12", front: 4, side: 5 }, { height: 18, roadType: "roadExact12", front: 3, side: 6 }, { height: 18, roadType: "road12to18", front: 4, side: 6 }, { height: 18, roadType: "road18to24", front: 5, side: 6 }, { height: 18, roadType: "roadAbove24", front: 5.5, side: 6 }, { height: 24, roadType: "road12Plus", front: 7, side: 7 }] }
+    ];
+
+    let currentUnit = 'ft';
+    let projectCostFloorsCustomized = false;
+    let saleScenarios = [{ id: 1, price: "", mode: "standard" }];
+    let nextSaleScenarioId = 2;
+    let costScenarioAreas = { standard: 0, tdrSetback: 0, tdr1: 0, tdr2: 0, tdrEligible: false, maxTdrExtraFloors: 0 };
+
+    function toggleSidebar() {
+      const sidebar = document.getElementById("sidebar");
+      const backdrop = document.getElementById("sidebarBackdrop");
+      if(sidebar) sidebar.classList.toggle("-translate-x-full");
+      if(backdrop) backdrop.classList.toggle("hidden");
+    }
+
+    function fmt(n) {
+      return Number.isFinite(n) ? n.toLocaleString(undefined, { maximumFractionDigits: 2 }) : "—";
+    }
+
+    function resetPlotDimensions() {
+      if (currentUnit !== "ft") setDimensionUnit("ft");
+      ["front", "rear", "left", "right"].forEach(id => document.getElementById(id).value = "");
+      ["road", "roadSide", "roads", "mode", "tdrFloors", "geometry"].forEach(id => document.getElementById(id).selectedIndex = -1);
+      projectCostFloorsCustomized = false;
+      ["costPlotSqYds", "costFootprintSqFt", "totalBuiltUpArea"].forEach(id => document.getElementById(id).value = "0");
+      ["costPerSqYd", "numFloors", "costPerSqFt", "reqTdrAreaSqYds", "tdrRatePerSqYd"].forEach(id => document.getElementById(id).value = "");
+      document.getElementById("tdrPurchaseCard").hidden = true;
+      document.querySelector(".cost-tdr-toggle").textContent = "Add TDR Purchase Cost";
+      saleScenarios = [{ id: 1, price: "", mode: "standard" }];
+      nextSaleScenarioId = 2;
+      costScenarioAreas = { standard: 0, tdrSetback: 0, tdr1: 0, tdr2: 0, tdrEligible: false, maxTdrExtraFloors: 0 };
+      renderSaleScenarios();
+      toggleTdrOptions();
+      document.getElementById("printCostRuleMode").textContent = "—";
+      ["printCostGrossPlot", "printCostGrossPlotBasis", "printCostFootprint", "printCostFloors"].forEach(id => document.getElementById(id).textContent = "—");
+      document.getElementById("printRuleTdrArea").textContent = "—";
+      calculateProjectCosts();
+      ["plotArea", "height", "footprint", "tdrArea"].forEach(id => document.getElementById(id).textContent = "—");
+      ["plotAreaSub", "heightSub", "footprintSub", "tdrAreaSub"].forEach(id => document.getElementById(id).textContent = "—");
+      document.getElementById("detail").innerHTML = "";
+      document.getElementById("drawingSummary").innerHTML = "";
+      document.getElementById("plan").innerHTML = "";
+      const statusEl = document.getElementById("status");
+      statusEl.className = "p-3 rounded-xl border bg-blue-50 text-blue-900 border-blue-200 text-xs font-medium flex items-center gap-2.5 shadow-sm";
+      statusEl.innerHTML = `<i class="fa-solid fa-circle-info text-blue-600 text-sm"></i><span>Form cleared. Enter plot dimensions and select the road and rule settings to start fresh.</span>`;
+    }
+
+    function setDimensionUnit(unit) {
+      if (currentUnit === unit) return;
+      const ids = ["front", "rear", "left", "right"];
+      const factor = unit === 'm' ? 0.3048 : (1 / 0.3048);
+      ids.forEach(id => {
+        const input = document.getElementById(id);
+        const val = parseFloat(input.value);
+        if (!isNaN(val)) {
+          input.value = (val * factor).toFixed(2);
+        }
+      });
+      currentUnit = unit;
+      document.getElementById("unitHeaderLabel").textContent = unit;
+      document.querySelectorAll(".unitLabel").forEach(el => el.textContent = unit);
+
+      const btnFt = document.getElementById("btnUnitFt");
+      const btnM = document.getElementById("btnUnitM");
+      if (unit === 'ft') {
+        btnFt.className = "px-2.5 py-1 text-[11px] font-bold rounded-md transition-all bg-white text-blue-600 shadow-sm";
+        btnM.className = "px-2.5 py-1 text-[11px] font-bold rounded-md transition-all text-slate-500 hover:text-slate-900";
+      } else {
+        btnM.className = "px-2.5 py-1 text-[11px] font-bold rounded-md transition-all bg-white text-blue-600 shadow-sm";
+        btnFt.className = "px-2.5 py-1 text-[11px] font-bold rounded-md transition-all text-slate-500 hover:text-slate-900";
+      }
+      calculate();
+    }
+
+    function baseRule(a) {
+      for (const r of rules) if (a >= r.min && a < r.max) return r;
+      return rules[rules.length - 1];
+    }
+
+    function roadTypeMatches(type, road) {
+      if (type === "all") return true;
+      if (type === "roadUpTo12") return road <= 12;
+      if (type === "roadExact12") return road === 12;
+      if (type === "roadAbove12") return road > 12;
+      if (type === "road12to18") return road > 12 && road <= 18;
+      if (type === "road18to24") return road > 18 && road <= 24;
+      if (type === "roadAbove24") return road > 24;
+      if (type === "road12Plus") return road >= 12;
+      return false;
+    }
+
+    function chooseStandardOption(rule, road) {
+      const matches = rule.options.filter(o => roadTypeMatches(o.roadType, road));
+      if (!matches.length) return null;
+      return matches.reduce((best, o) => o.height > best.height ? o : best, matches[0]);
+    }
+
+    function highRiseRule(h, roads) {
+      if (h <= 36) return { road: 12, open: 8 };
+      if (h <= 48) return { road: 18, open: 10 };
+      if (h <= 60) return { road: roads > 1 ? 18 : 24, open: 12 };
+      if (h <= 120) return { road: roads > 1 ? 24 : 30, open: 14 };
+      return { road: 30, open: 16 };
+    }
+
+    function tdrSetbackRule(a, road, h) {
+      if (road < 9) return { eligible: false, reason: "TDR floors not allowed for road < 9m." };
+      if (h < 24) {
+        const front = road <= 18 ? 1.5 : 3;
+        let side = 2.5;
+        if (a > 200 && a <= 300) side = 1;
+        else if (a > 300 && a <= 500) side = 1.5;
+        else if (a > 500) side = 2.5;
+        return { eligible: true, front, side, extraFloors: (a > 100 && a <= 200) ? 1 : 2 };
+      }
+      const s = h <= 36 ? 7 : h <= 48 ? 8 : h <= 70 ? 9 : 12;
+      return { eligible: true, front: s, side: s, extraFloors: 2 };
+    }
+
+    function getFloorsFromHeight(h) {
+      if (h <= 7) return 2;
+      if (h <= 10) return 3;
+      if (h <= 12) return 4;
+      if (h <= 15) return 5;
+      if (h <= 18) return 6;
+      if (h <= 24) return 8;
+      return Math.floor(h / 3);
+    }
+
+    function toggleTdrOptions() {
+      const m = document.getElementById("mode").value;
+      const box = document.getElementById("tdrOptions");
+      if (m === "tdr" || m === "compare") {
+        box.classList.remove("hidden");
+      } else {
+        box.classList.add("hidden");
+      }
+    }
+
+    function calculate() {
+      const statusEl = document.getElementById("status");
+      let eastRaw = +document.getElementById("front").value, westRaw = +document.getElementById("rear").value;
+      let northRaw = +document.getElementById("left").value, southRaw = +document.getElementById("right").value;
+      const roadW = +document.getElementById("road").value, roadsN = +document.getElementById("roads").value;
+      const roadSide = document.getElementById("roadSide").value, modeV = document.getElementById("mode").value;
+      const tdrFloorChoice = +document.getElementById("tdrFloors").value;
+
+      if ([eastRaw, westRaw, northRaw, southRaw].some(x => !x || x <= 0)) {
+        if(statusEl) {
+          statusEl.className = "p-3 rounded-xl border bg-amber-50 text-amber-900 border-amber-200 text-xs font-medium flex items-center gap-2.5 shadow-sm";
+          statusEl.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-amber-600 text-sm"></i><span>Please enter positive numeric dimensions.</span>`;
+        }
+        return;
+      }
+
+      if (!roadW || !roadsN || !roadSide || !modeV || !document.getElementById("geometry").value || ((modeV === "tdr" || modeV === "compare") && document.getElementById("tdrFloors").value === "")) {
+        if (statusEl) {
+          statusEl.className = "p-3 rounded-xl border bg-amber-50 text-amber-900 border-amber-200 text-xs font-medium flex items-center gap-2.5 shadow-sm";
+          statusEl.innerHTML = `<i class="fa-solid fa-triangle-exclamation text-amber-600 text-sm"></i><span>Please select road width, road side, abutting roads, geometry, and rule mode options.</span>`;
+        }
+        return;
+      }
+
+      const FT_TO_M = 0.3048;
+      const east = currentUnit === 'm' ? eastRaw / FT_TO_M : eastRaw;
+      const west = currentUnit === 'm' ? westRaw / FT_TO_M : westRaw;
+      const north = currentUnit === 'm' ? northRaw / FT_TO_M : northRaw;
+      const south = currentUnit === 'm' ? southRaw / FT_TO_M : southRaw;
+
+      const vals = { east: east * FT_TO_M, west: west * FT_TO_M, north: north * FT_TO_M, south: south * FT_TO_M };
+      // Corrected survey axis mapping: North/South side lengths measure East-West span, East/West side lengths measure North-South span
+      const ew = (vals.north + vals.south) / 2, ns = (vals.east + vals.west) / 2, a = ew * ns;
+      
+      if(statusEl) {
+        statusEl.className = "p-3 rounded-xl border bg-emerald-50 text-emerald-800 border-emerald-200/80 text-xs font-medium flex items-center gap-2.5 shadow-sm";
+        statusEl.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600 text-sm"></i><span>Area statement successfully computed.</span>`;
+      }
+
+      const b = baseRule(a);
+      let standardOpt = chooseStandardOption(b, roadW);
+      if (!standardOpt) {
+        standardOpt = b.options.reduce((best, o) => roadTypeMatches(o.roadType, roadW) ? o : best, b.options[0]);
+      }
+
+      let standardH = standardOpt.height, standardFs = standardOpt.front, standardSs = standardOpt.side, park = b.park, standardHigh = standardH >= 24;
+
+      if (standardHigh) {
+        const hr = highRiseRule(standardH, roadsN);
+        if (roadW < hr.road) {
+          const nonHr = b.options.filter(o => o.height < 24 && roadTypeMatches(o.roadType, roadW));
+          if (nonHr.length) {
+            standardOpt = nonHr.reduce((best, o) => o.height > best.height ? o : best, nonHr[0]);
+            standardH = standardOpt.height; standardFs = standardOpt.front; standardSs = standardOpt.side; standardHigh = false;
+          } else {
+            standardFs = hr.open; standardSs = hr.open;
+          }
+        } else {
+          standardFs = hr.open; standardSs = hr.open;
+        }
+      }
+
+      const standardDims = buildableDims(standardFs, standardSs, roadSide, vals);
+      const standardFootprintA = standardDims.w * standardDims.d;
+      const tdr = tdrSetbackRule(a, roadW, standardH);
+      const eligibleTdrDims = tdr.eligible ? buildableDims(tdr.front, tdr.side, roadSide, vals) : null;
+
+      let chosenFs = standardFs, chosenSs = standardSs, chosenH = standardH, chosenFootprint = standardFootprintA;
+      let additionalArea = 0, floorsUsed = 0, tdrDims = null;
+
+      const numFloors = getFloorsFromHeight(standardH);
+      const isTdrMode = (modeV === 'tdr' || modeV === 'compare') && tdr.eligible;
+
+      if (isTdrMode) {
+        chosenFs = tdr.front; chosenSs = tdr.side; chosenH = standardH;
+        tdrDims = eligibleTdrDims;
+        chosenFootprint = tdrDims.w * tdrDims.d;
+        floorsUsed = Math.min(Math.max(tdrFloorChoice, 0), tdr.extraFloors || 2);
+        
+        const noOfSlabs = numFloors + 1;
+        const setbackRelaxationArea = (chosenFootprint - standardFootprintA) * noOfSlabs;
+        const extraFloorArea = chosenFootprint * floorsUsed;
+        additionalArea = setbackRelaxationArea + extraFloorArea;
+      }
+
+      const selectedTdr = modeV === "tdr" && tdr.eligible;
+      const selectedSetback = selectedTdr ? { front: chosenFs, side: chosenSs } : { front: standardFs, side: standardSs };
+      
+      const stdRem = remainingSideDimensions(vals, standardFs, standardSs, roadSide);
+      const tdrRem = isTdrMode ? remainingSideDimensions(vals, chosenFs, chosenSs, roadSide) : stdRem;
+
+      const plotAreaSqft = a / 0.092903;
+      const plotAreaSqyd = a / 0.836127;
+      
+      const totalSlabsStandard = numFloors + 1;
+      const totalSlabsTdr = numFloors + 1 + (isTdrMode ? floorsUsed : 0);
+      const totalBuiltUpStandard = totalSlabsStandard * standardFootprintA / 0.092903;
+      const totalBuiltUpTdr = totalSlabsTdr * chosenFootprint / 0.092903;
+
+      const previousScenarioOptions = `${costScenarioAreas.tdrEligible}:${costScenarioAreas.maxTdrExtraFloors}`;
+      const tdrFootprintArea = eligibleTdrDims ? eligibleTdrDims.w * eligibleTdrDims.d : 0;
+      const costBaseFloors = projectCostFloorsCustomized ? (parseFloat(document.getElementById("numFloors").value) || 0) : totalSlabsStandard;
+      costScenarioAreas = {
+        standard: costBaseFloors * standardFootprintA / 0.092903,
+        tdrSetback: tdr.eligible ? costBaseFloors * tdrFootprintArea / 0.092903 : 0,
+        tdr1: tdr.eligible ? (costBaseFloors + 1) * tdrFootprintArea / 0.092903 : 0,
+        tdr2: tdr.eligible ? (costBaseFloors + 2) * tdrFootprintArea / 0.092903 : 0,
+        tdrEligible: !!tdr.eligible,
+        maxTdrExtraFloors: tdr.eligible ? (tdr.extraFloors || 0) : 0
+      };
+      if (previousScenarioOptions !== `${costScenarioAreas.tdrEligible}:${costScenarioAreas.maxTdrExtraFloors}`) renderSaleScenarios();
+
+      const stdPlinthSqft = standardFootprintA / 0.092903;
+      const stdPlinthSqyd = standardFootprintA / 0.836127;
+      const tdrPlinthSqft = chosenFootprint / 0.092903;
+      const tdrPlinthSqyd = chosenFootprint / 0.836127;
+
+      const stdCoverage = (standardFootprintA / a) * 100;
+      const tdrCoverage = (chosenFootprint / a) * 100;
+
+      document.getElementById("plotArea").textContent = `${fmt(plotAreaSqft)} ft²`;
+      document.getElementById("plotAreaSub").textContent = `${fmt(plotAreaSqyd)} Sq.Yd`;
+
+      document.getElementById("height").textContent = `${fmt(standardH)} m`;
+      document.getElementById("heightSub").textContent = `${park} + ${numFloors + (isTdrMode ? floorsUsed : 0)} Floors`;
+
+      document.getElementById("footprint").textContent = `${fmt(isTdrMode ? tdrPlinthSqft : stdPlinthSqft)} ft²`;
+      document.getElementById("footprintSub").textContent = `Ground Coverage (${fmt(isTdrMode ? tdrCoverage : stdCoverage)}%)`;
+
+      document.getElementById("tdrArea").textContent = additionalArea ? `${fmt(additionalArea / 0.092903)} ft²` : "0 ft²";
+      document.getElementById("tdrAreaSub").textContent = additionalArea ? `${fmt(additionalArea / 0.836127)} Sq.Yd` : "Rule 167 Benefit";
+
+      const roadBand = standardOpt.roadType === "roadUpTo12" ? "Up to 12m" : "All type of roads";
+
+      let detailHtml = `
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold w-1/3">Site Dimensions</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-medium text-slate-800">East ${fmt(east)} ft &times; West ${fmt(west)} ft &times; North ${fmt(north)} ft &times; South ${fmt(south)} ft</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Abutting Road Details</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-medium text-slate-800">${fmt(roadW)} m (${fmt(roadW / FT_TO_M)} ft) &bull; ${roadsN === 1 ? "Single road" : "Two or more roads"} &bull; <span class="text-blue-600 font-bold">${roadSide.toUpperCase()}</span> Frontage</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Rule Category</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-medium text-slate-800">${a < 1500 ? "Table-17 Non-High-Rise Category" : "Table-17 Upper Plot-Size Category"}</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Parking Requirement</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-medium text-slate-800">${park}</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Standard Permissible Height</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-medium text-slate-800">${fmt(standardH)} m (${roadBand})</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Total Slabs (N+1+TDR Floors)</th>
+          <td ${isTdrMode ? 'colspan="2"' : ''} class="p-2.5 font-bold text-slate-900"><strong class="text-blue-900">${totalSlabsTdr} Slabs</strong> (${numFloors} Standard floors + 1 stilt slab + ${floorsUsed} TDR floors)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold align-top" rowspan="${isTdrMode ? 2 : 1}">Remaining Buildable Span</th>
+      `;
+
+      if (isTdrMode) {
+        detailHtml += `
+          <td class="p-2 font-medium text-slate-800 border-r border-slate-100">Front width: ${fmt(stdRem.primaryFt)} ft (${fmt(stdRem.primaryM)} m)</td>
+          <td class="tdr-hatch-cell tdr-hatch-top p-2 font-medium text-emerald-900 font-semibold bg-emerald-50/40 border-l border-emerald-100">Front width: ${fmt(tdrRem.primaryFt)} ft (${fmt(tdrRem.primaryM)} m)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <td class="p-2 font-medium text-slate-800 border-r border-slate-100">Depth: ${fmt(stdRem.secondaryFt)} ft (${fmt(stdRem.secondaryM)} m)</td>
+          <td class="tdr-hatch-cell p-2 font-medium text-emerald-900 font-semibold bg-emerald-50/40 border-l border-emerald-100">Depth: ${fmt(tdrRem.secondaryFt)} ft (${fmt(tdrRem.secondaryM)} m)</td>
+        </tr>
+        <tr class="rule-mode-row hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Rule Mode Applied</th>
+          <td class="p-2.5 font-medium text-blue-600 border-r border-slate-100">Rule 57 Table-17 Standard</td>
+          <td class="tdr-hatch-cell p-2.5 font-medium text-emerald-700 font-bold bg-emerald-50/40 border-l border-emerald-100">Rule 167 TDR Setbacks</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Plinth Area</th>
+          <td class="p-2.5 font-bold text-slate-900 border-r border-slate-100">${fmt(stdPlinthSqft)} sq.ft (${fmt(stdPlinthSqyd)} Sq.Yd)</td>
+          <td class="tdr-hatch-cell p-2.5 font-bold text-emerald-700 bg-emerald-50/40 border-l border-emerald-100">${fmt(tdrPlinthSqft)} sq.ft (${fmt(tdrPlinthSqyd)} Sq.Yd)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Minimum Front Setback</th>
+          <td class="p-2.5 font-medium text-slate-900 border-r border-slate-100">${fmt(standardFs)} m / ${fmt(standardFs / FT_TO_M)} ft (Front)</td>
+          <td class="tdr-hatch-cell p-2.5 font-medium text-emerald-700 font-semibold bg-emerald-50/40 border-l border-emerald-100">${fmt(chosenFs)} m / ${fmt(chosenFs / FT_TO_M)} ft (Front)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Remaining Sides Setback</th>
+          <td class="p-2.5 font-medium text-slate-900 border-r border-slate-100">${fmt(standardSs)} m / ${fmt(standardSs / FT_TO_M)} ft</td>
+          <td class="tdr-hatch-cell p-2.5 font-medium text-emerald-700 font-semibold bg-emerald-50/40 border-l border-emerald-100">${fmt(chosenSs)} m / ${fmt(chosenSs / FT_TO_M)} ft</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Coverage</th>
+          <td class="p-2.5 font-bold text-blue-600 border-r border-slate-100">${fmt(stdCoverage)}%</td>
+          <td class="tdr-hatch-cell p-2.5 font-bold text-emerald-700 bg-emerald-50/40 border-l border-emerald-100">${fmt(tdrCoverage)}%</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors bg-slate-50/50">
+          <th class="p-2.5 text-slate-900 font-bold">Total Built-Up Area</th>
+          <td class="p-2.5 font-bold text-blue-900 border-r border-slate-100">${fmt(totalBuiltUpStandard)} sq.ft</td>
+          <td class="tdr-hatch-cell tdr-hatch-bottom p-2.5 font-extrabold text-emerald-800 bg-emerald-100/50 border-l border-emerald-200">${fmt(totalBuiltUpTdr)} sq.ft</td>
+        </tr>
+        `;
+      } else {
+        detailHtml += `
+          <td class="p-2.5 font-medium text-slate-800">Front width: ${fmt(stdRem.primaryFt)} ft (${fmt(stdRem.primaryM)} m)<br>Depth: ${fmt(stdRem.secondaryFt)} ft (${fmt(stdRem.secondaryM)} m)</td>
+        </tr>
+        <tr class="rule-mode-row hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Rule Mode Applied</th>
+          <td class="p-2.5 font-medium text-blue-600">Rule 57 Table-17 Standard</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Plinth Area</th>
+          <td class="p-2.5 font-bold text-slate-900">${fmt(stdPlinthSqft)} sq.ft (${fmt(stdPlinthSqyd)} Sq.Yd)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Minimum Front Setback</th>
+          <td class="p-2.5 font-medium text-slate-900">${fmt(standardFs)} m / ${fmt(standardFs / FT_TO_M)} ft (Front)</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Remaining Sides Setback</th>
+          <td class="p-2.5 font-medium text-slate-900">${fmt(standardSs)} m / ${fmt(standardSs / FT_TO_M)} ft</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <th class="p-2.5 text-slate-500 font-semibold">Coverage</th>
+          <td class="p-2.5 font-bold text-blue-600">${fmt(stdCoverage)}%</td>
+        </tr>
+        <tr class="hover:bg-slate-50/80 transition-colors bg-blue-50/30">
+          <th class="p-2.5 text-slate-900 font-bold">Total Built-Up Area</th>
+          <td class="p-2.5 font-bold text-blue-900">${fmt(totalBuiltUpStandard)} sq.ft</td>
+        </tr>
+        `;
+      }
+
+      document.getElementById("detail").innerHTML = detailHtml;
+
+      document.getElementById("drawingSummary").innerHTML = `
+        <tr>
+          <td class="p-2 font-semibold text-slate-600">Plot Area</td>
+          <td class="p-2 font-mono border-r border-slate-200">${fmt(plotAreaSqft)} sq.ft<br><span class="text-slate-500 text-[10px]">${fmt(plotAreaSqyd)} Sq.Yd</span></td>
+          <td class="p-2 font-semibold text-slate-600">Calculated Plinth Area</td>
+          <td class="p-2 font-mono text-blue-600 font-bold">${fmt(isTdrMode ? tdrPlinthSqft : stdPlinthSqft)} sq.ft<br><span class="text-slate-500 font-normal text-[10px]">${fmt(isTdrMode ? tdrPlinthSqyd : stdPlinthSqyd)} Sq.Yd</span></td>
+        </tr>
+        <tr>
+          <td class="p-2 font-semibold text-slate-600">Permitted Height & Floors</td>
+          <td class="p-2 font-mono border-r border-slate-200">${fmt(standardH)} m<br><span class="text-slate-500 text-[10px]">${park} + ${numFloors + (isTdrMode ? floorsUsed : 0)} Floors</span></td>
+          <td class="p-2 font-semibold text-slate-600">Total Built-Up Area</td>
+          <td class="p-2 font-mono text-blue-700 font-bold">${fmt(isTdrMode ? totalBuiltUpTdr : totalBuiltUpStandard)} sq.ft<br><span class="text-slate-500 font-normal text-[10px]">${totalSlabsTdr} Slabs</span></td>
+        </tr>
+      `;
+
+      document.getElementById("costPlotSqYds").value = plotAreaSqyd.toFixed(2);
+      document.getElementById("costFootprintSqFt").value = (isTdrMode ? tdrPlinthSqft : stdPlinthSqft).toFixed(2);
+      if (!projectCostFloorsCustomized) document.getElementById("numFloors").value = String(isTdrMode ? totalSlabsTdr : totalSlabsStandard);
+      document.getElementById("printCostGrossPlot").textContent = fmt(plotAreaSqyd);
+      document.getElementById("printCostGrossPlotBasis").textContent = fmt(plotAreaSqyd);
+      document.getElementById("printCostFootprint").textContent = fmt(isTdrMode ? tdrPlinthSqft : stdPlinthSqft);
+      document.getElementById("printCostFloors").textContent = String(isTdrMode ? totalSlabsTdr : totalSlabsStandard);
+      document.getElementById("printCostRuleMode").textContent = modeV === "tdr" ? "TDR (Rule 167)" : modeV === "compare" ? "Standard vs TDR comparison" : "Standard (Rule 57 / Table-17)";
+      document.getElementById("printRuleTdrArea").textContent = fmt(additionalArea / 0.836127);
+      calculateProjectCosts();
+
+      draw(east, west, north, south, selectedSetback.front, selectedSetback.side, isTdrMode ? chosenFootprint : standardFootprintA, additionalArea > 0, roadSide);
+    }
+
+    function toggleProjectCost() {
+      const panel = document.getElementById("projectCostPanel");
+      panel.hidden = !panel.hidden;
+      if (!panel.hidden) {
+        calculateProjectCosts();
+        panel.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    function toggleTdrPurchaseSection() {
+      const card = document.getElementById("tdrPurchaseCard");
+      card.hidden = !card.hidden;
+      document.querySelector(".cost-tdr-toggle").textContent = card.hidden ? "Add TDR Purchase Cost" : "Remove TDR Purchase Cost";
+      calculateProjectCosts();
+    }
+
+    function saleOptionLabel(mode) {
+      return ({ standard: "Standard", tdrSetback: "TDR setbacks", tdr1: "TDR + 1 floor", tdr2: "TDR + 2 floors" })[mode] || "Standard";
+    }
+
+    function renderSaleScenarios() {
+      const host = document.getElementById("costScenarios");
+      const printHost = document.getElementById("printSaleScenarios");
+      const options = ["standard"];
+      if (costScenarioAreas.tdrEligible) options.push("tdrSetback");
+      if (costScenarioAreas.tdrEligible && costScenarioAreas.maxTdrExtraFloors >= 1) options.push("tdr1");
+      if (costScenarioAreas.tdrEligible && costScenarioAreas.maxTdrExtraFloors >= 2) options.push("tdr2");
+      saleScenarios.forEach(scenario => { if (!options.includes(scenario.mode)) scenario.mode = "standard"; });
+      host.innerHTML = saleScenarios.map((scenario, index) => `
+        <div class="cost-scenario" data-scenario-id="${scenario.id}">
+          <div class="cost-scenario-controls"><div class="cost-scenario-title">Sale Value ${index + 1}</div>${saleScenarios.length > 1 ? `<button type="button" class="cost-scenario-remove" aria-label="Remove comparison ${index + 1}" onclick="removeSaleScenario(${scenario.id})">Remove</button>` : ""}</div>
+          <label class="text-[9px] font-semibold text-slate-600" for="saleMode${scenario.id}">Building option</label>
+          <select id="saleMode${scenario.id}" class="cost-scenario-mode" onchange="updateSaleScenario(${scenario.id}, 'mode', this.value)">${options.map(mode => `<option value="${mode}" ${scenario.mode === mode ? "selected" : ""}>${saleOptionLabel(mode)}</option>`).join("")}</select>
+          <div class="cost-field"><label for="salePrice${scenario.id}">Sale Price (₹ / Sq. Ft)</label><input id="salePrice${scenario.id}" type="number" min="0" placeholder="Enter price" value="${scenario.price}" oninput="updateSaleScenario(${scenario.id}, 'price', this.value)"></div>
+          <div class="cost-scenario-result">Saleable area<strong id="scenarioArea${scenario.id}">—</strong>Estimated cost<strong id="scenarioCost${scenario.id}">—</strong>Revenue<strong id="scenarioRevenue${scenario.id}">—</strong>Net P/L<strong id="scenarioProfit${scenario.id}">—</strong></div>
+        </div>`).join("");
+      printHost.innerHTML = saleScenarios.map((scenario, index) => `
+        <tr><td>Sale Value ${index + 1}</td><td id="printSaleOption${scenario.id}">${saleOptionLabel(scenario.mode)}</td><td id="printSalePrice${scenario.id}">—</td><td><span id="printSaleArea${scenario.id}">—</span> Sq. Ft</td><td id="printScenarioCost${scenario.id}">—</td><td id="printRevenue${scenario.id}">—</td><td id="printProfit${scenario.id}">—</td></tr>`).join("");
+      calculateProjectCosts();
+    }
+
+    function addSaleScenario() {
+      saleScenarios.push({ id: nextSaleScenarioId++, price: "", mode: "standard" });
+      renderSaleScenarios();
+    }
+
+    function removeSaleScenario(id) {
+      if (saleScenarios.length <= 1) return;
+      saleScenarios = saleScenarios.filter(scenario => scenario.id !== id);
+      renderSaleScenarios();
+    }
+
+    function updateSaleScenario(id, key, value) {
+      const scenario = saleScenarios.find(item => item.id === id);
+      if (!scenario) return;
+      scenario[key] = value;
+      if (key === "mode") document.getElementById(`printSaleOption${id}`).textContent = saleOptionLabel(value);
+      calculateProjectCosts();
+    }
+
+    function calculateProjectCosts() {
+      const read = id => parseFloat(document.getElementById(id).value) || 0;
+      const money = value => "₹ " + (Number.isFinite(value) ? value : 0).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      const grossSqYds = read("costPlotSqYds");
+      const landRate = read("costPerSqYd");
+      const footprintSqFt = read("costFootprintSqFt");
+      const floors = read("numFloors");
+      const constructionRate = read("costPerSqFt");
+      const tdrArea = read("reqTdrAreaSqYds");
+      const tdrRate = read("tdrRatePerSqYd");
+      const landCost = grossSqYds * landRate;
+      const builtUpArea = footprintSqFt * floors;
+      const constructionCost = builtUpArea * constructionRate;
+      const tdrCard = document.getElementById("tdrPurchaseCard");
+      const tdrPurchaseCost = tdrCard.hidden ? 0 : tdrArea * tdrRate;
+      const totalProjectCost = landCost + constructionCost + tdrPurchaseCost;
+
+      document.getElementById("totalLandCost").textContent = money(landCost);
+      document.getElementById("totalTdrPurchaseCost").textContent = money(tdrPurchaseCost);
+      document.getElementById("totalBuiltUpArea").value = builtUpArea.toFixed(2);
+      document.getElementById("totalConstCost").textContent = money(constructionCost);
+      document.getElementById("summaryTotalProjectCost").textContent = money(totalProjectCost);
+
+      document.getElementById("printLandRate").textContent = landRate.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printLandCost").textContent = money(landCost);
+      document.getElementById("printConstructionRate").textContent = constructionRate.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printCostBuiltup").textContent = builtUpArea.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printConstructionCost").textContent = money(constructionCost);
+      document.getElementById("printTdrPurchasedArea").textContent = tdrArea.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printTdrAreaEntered").textContent = tdrArea.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printTdrRate").textContent = tdrRate.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printTdrRateSummary").textContent = tdrRate.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      document.getElementById("printTdrCost").textContent = money(tdrPurchaseCost);
+      document.getElementById("printTdrCostSummary").textContent = money(tdrPurchaseCost);
+      document.getElementById("printTdrPurchaseRow").hidden = tdrCard.hidden;
+      document.getElementById("printProjectCost").textContent = money(totalProjectCost);
+
+      saleScenarios.forEach((scenario, index) => {
+        const rawPrice = String(scenario.price).trim();
+        const price = parseFloat(rawPrice);
+        const validPrice = rawPrice !== "" && Number.isFinite(price) && price >= 0;
+        const saleableArea = costScenarioAreas[scenario.mode] || 0;
+        const isTdrScenario = scenario.mode !== "standard";
+        const calculatedTdrArea = isTdrScenario ? Math.max(0, saleableArea - costScenarioAreas.standard) / 9 : 0;
+        const scenarioTdrArea = isTdrScenario && !tdrCard.hidden && tdrArea > 0 ? tdrArea : calculatedTdrArea;
+        const scenarioConstructionCost = saleableArea * constructionRate;
+        const scenarioCost = landCost + scenarioConstructionCost + scenarioTdrArea * tdrRate;
+        const revenue = validPrice ? saleableArea * price : null;
+        const profit = revenue === null ? null : revenue - scenarioCost;
+        const priceText = validPrice ? money(price) : "—";
+        const scenarioCostText = money(scenarioCost);
+        const revenueText = revenue === null ? "—" : money(revenue);
+        const profitText = profit === null ? "—" : (profit < 0 ? "− " : "") + money(Math.abs(profit));
+        document.getElementById(`scenarioArea${scenario.id}`).textContent = saleableArea.toLocaleString("en-IN", { maximumFractionDigits: 2 }) + " Sq. Ft";
+        document.getElementById(`scenarioCost${scenario.id}`).textContent = scenarioCostText;
+        document.getElementById(`scenarioRevenue${scenario.id}`).textContent = revenueText;
+        const screenProfit = document.getElementById(`scenarioProfit${scenario.id}`);
+        screenProfit.textContent = profitText;
+        screenProfit.style.color = profit === null ? "#101828" : profit >= 0 ? "#067647" : "#b42318";
+        document.getElementById(`printSalePrice${scenario.id}`).textContent = priceText;
+        document.getElementById(`printSaleArea${scenario.id}`).textContent = saleableArea.toLocaleString("en-IN", { maximumFractionDigits: 2 });
+        document.getElementById(`printScenarioCost${scenario.id}`).textContent = scenarioCostText;
+        document.getElementById(`printRevenue${scenario.id}`).textContent = revenueText;
+        const printProfit = document.getElementById(`printProfit${scenario.id}`);
+        printProfit.textContent = profitText;
+        printProfit.style.color = profit === null ? "#101828" : profit >= 0 ? "#067647" : "#b42318";
+      });
+    }
+
+    function buildableDims(frontSetback, sideSetback, roadSide, v) {
+      // North & South boundaries define horizontal East-West span (ew)
+      // East & West boundaries define vertical North-South span (ns)
+      const ew = (v.north + v.south) / 2, ns = (v.east + v.west) / 2;
+      if (roadSide === "east" || roadSide === "west") {
+        const width = Math.max(0, ns - 2 * sideSetback);
+        const depth = Math.max(0, ew - frontSetback - sideSetback);
+        return { w: width, d: depth };
+      }
+      const width = Math.max(0, ew - 2 * sideSetback);
+      const depth = Math.max(0, ns - frontSetback - sideSetback);
+      return { w: width, d: depth };
+    }
+
+    function remainingSideDimensions(v, frontSetback, sideSetback, roadSide) {
+      // ew is East-West span (derived from North & South side lengths)
+      // ns is North-South span (derived from East & West side lengths)
+      const ew = (v.north + v.south) / 2, ns = (v.east + v.west) / 2;
+      
+      if (roadSide === "north" || roadSide === "south") {
+        const frontW = Math.max(0, ew - 2 * sideSetback);
+        const depth = Math.max(0, ns - frontSetback - sideSetback);
+        return {
+          primaryFt: frontW / 0.3048,
+          primaryM: frontW,
+          secondaryFt: depth / 0.3048,
+          secondaryM: depth
+        };
+      } else {
+        const frontW = Math.max(0, ns - 2 * sideSetback);
+        const depth = Math.max(0, ew - frontSetback - sideSetback);
+        return {
+          primaryFt: frontW / 0.3048,
+          primaryM: frontW,
+          secondaryFt: depth / 0.3048,
+          secondaryM: depth
+        };
+      }
+    }
+
+    function draw(east, west, north, south, fs, ss, area, tdr, roadSide) {
+      const svg = document.getElementById("plan");
+      svg.innerHTML = "";
+      const NS = "http://www.w3.org/2000/svg";
+
+      const add = (tag, attrs, text = "") => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        if (text) e.textContent = text;
+        svg.appendChild(e);
+        return e;
+      };
+
+      const addTo = (parent, tag, attrs, text = "") => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        if (text) e.textContent = text;
+        parent.appendChild(e);
+        return e;
+      };
+
+      const defs = add("defs", {});
+      const setPat = addTo(defs, "pattern", { id: "setHatch", width: 10, height: 10, patternUnits: "userSpaceOnUse", patternTransform: "rotate(45)" });
+      addTo(setPat, "line", { x1: 0, y1: 0, x2: 0, y2: 10, stroke: "#cbd5e1", "stroke-width": 2 });
+
+      // Canvas setup - utilizing full available area
+      const canvasW = 794, canvasH = 980;
+      const margin = 50; 
+      const drawAreaW = canvasW - margin * 2;
+      const drawAreaH = canvasH - margin * 2;
+
+      const ewM = (north + south) / 2 * 0.3048;
+      const nsM = (east + west) / 2 * 0.3048;
+
+      const scale = Math.min(drawAreaW / ewM, drawAreaH / nsM);
+      const plotW = ewM * scale;
+      const plotH = nsM * scale;
+
+      // Center the diagram inside the canvas viewport
+      const plotX = margin + (drawAreaW - plotW) / 2;
+      const plotY = margin + (drawAreaH - plotH) / 2;
+
+      const fsPx = fs * scale;
+      const ssPx = ss * scale;
+
+      let bX = plotX + ssPx, bY = plotY + ssPx;
+      let bW = plotW - ssPx * 2, bH = plotH - ssPx * 2;
+
+      if (roadSide === "east") { bX = plotX + ssPx; bW = Math.max(0, plotW - fsPx - ssPx); }
+      else if (roadSide === "west") { bX = plotX + fsPx; bW = Math.max(0, plotW - fsPx - ssPx); }
+      else if (roadSide === "north") { bY = plotY + fsPx; bH = Math.max(0, plotH - fsPx - ssPx); }
+      else if (roadSide === "south") { bH = Math.max(0, plotH - fsPx - ssPx); }
+
+      let roadX = plotX, roadY = plotY - 40, roadW_px = plotW, roadH_px = 30;
+      if (roadSide === "east") { roadX = plotX + plotW + 10; roadY = plotY; roadW_px = 30; roadH_px = plotH; }
+      else if (roadSide === "west") { roadX = plotX - 40; roadY = plotY; roadW_px = 30; roadH_px = plotH; }
+      else if (roadSide === "south") { roadX = plotX; roadY = plotY + plotH + 10; roadW_px = plotW; roadH_px = 30; }
+
+      // Abutting Road Representation
+      add("rect", { x: roadX, y: roadY, width: roadW_px, height: roadH_px, fill: "#f1f5f9", stroke: "#94a3b8", "stroke-width": 1.5, "stroke-dasharray": "4 4" });
+      add("text", { 
+        x: roadX + roadW_px / 2, 
+        y: roadY + roadH_px / 2 + 4, 
+        "text-anchor": "middle", 
+        class: "text-xs font-bold fill-slate-600 uppercase tracking-widest",
+        transform: (roadSide === "east" || roadSide === "west") ? `rotate(-90 ${roadX + roadW_px / 2} ${roadY + roadH_px / 2})` : ""
+      }, "Abutting Road");
+
+      // Full Plot Boundary (with Setback Hatch Pattern)
+      add("rect", { x: plotX, y: plotY, width: plotW, height: plotH, fill: "url(#setHatch)", stroke: "#1e293b", "stroke-width": 2.5 });
+
+      // Buildable Footprint Box
+      if (bW > 0 && bH > 0) {
+        add("rect", { x: bX, y: bY, width: bW, height: bH, fill: tdr ? "#ecfdf5" : "#eff6ff", stroke: tdr ? "#10b981" : "#2563eb", "stroke-width": 2 });
+        add("text", { x: bX + bW / 2, y: bY + bH / 2 - 8, "text-anchor": "middle", class: "text-xs font-bold fill-slate-900" }, "BUILDABLE FOOTPRINT");
+        add("text", { x: bX + bW / 2, y: bY + bH / 2 + 10, "text-anchor": "middle", class: "text-xs font-mono font-bold fill-blue-600" }, Math.round(area / 0.092903).toLocaleString() + " sq.ft");
+      }
+
+      // Plot Dimension Labels (North & South horizontal, East & West vertical)
+      add("text", { x: plotX + plotW / 2, y: plotY - 10, "text-anchor": "middle", class: "text-xs font-mono fill-slate-700" }, "North: " + fmt(north) + " ft");
+      add("text", { x: plotX + plotW / 2, y: plotY + plotH + 20, "text-anchor": "middle", class: "text-xs font-mono fill-slate-700" }, "South: " + fmt(south) + " ft");
+      
+      add("text", { 
+        x: plotX - 14, 
+        y: plotY + plotH / 2, 
+        "text-anchor": "middle", 
+        class: "text-xs font-mono fill-slate-700",
+        transform: `rotate(-90 ${plotX - 14} ${plotY + plotH / 2})`
+      }, "West: " + fmt(west) + " ft");
+      
+      add("text", { 
+        x: plotX + plotW + 16, 
+        y: plotY + plotH / 2, 
+        "text-anchor": "middle", 
+        class: "text-xs font-mono fill-slate-700",
+        transform: `rotate(90 ${plotX + plotW + 16} ${plotY + plotH / 2})`
+      }, "East: " + fmt(east) + " ft");
+    }
+
+    function printPDF() {
+      calculate();
+      if (window.AndroidPrint) { AndroidPrint.print(); return; }
+      window.print();
+    }
+
+    {
+      const today = new Date().toISOString().split('T')[0];
+      const d1 = document.getElementById('printDateStamp1');
+      const d2 = document.getElementById('printDateStamp2');
+      const d3 = document.getElementById('printDateStamp3');
+      if(d1) d1.textContent = 'Date: ' + today;
+      if(d2) d2.textContent = 'Date: ' + today;
+      if(d3) d3.textContent = 'Date: ' + today;
+      renderSaleScenarios();
+      toggleTdrOptions();
+      calculate();
+    }
+  </script>
+</body>
+</html>
