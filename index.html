@@ -36,8 +36,9 @@
       <button id="menuToggle" class="icon-button menu-toggle" aria-label="Open menu">☰</button>
       <img class="header-logo" src="assets/idea-logo.png" alt="IDEA ERP Lite">
       <span class="topbar-spacer"></span>
+      <button id="installButton" class="button install-button" aria-label="Install app" hidden>↓ Install app</button>
       <span id="userBadge" class="user-badge"></span>
-      <button id="changePasswordButton" class="button quiet">Change password</button>
+      <button id="changePasswordButton" class="button quiet" aria-label="Change password">Change password</button>
       <button id="logoutButton" class="button quiet">Log out</button>
     </header>
     <div class="app-layout">
@@ -57,7 +58,7 @@
             <button data-page="area" class="nav-item">▱ <span>Area Statement</span></button>
           </div>
         </nav>
-        <div class="nav-bottom"><span class="status-dot"></span> Connected to ERP service</div>
+        <div class="nav-bottom"><span id="connectivityDot" class="status-dot"></span><span id="connectivityLabel">Online · ERP service</span></div>
       </aside>
       <button id="navScrim" class="nav-scrim" aria-label="Close menu" hidden></button>
       <main id="content" class="content" tabindex="-1"></main>

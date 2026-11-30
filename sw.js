@@ -1,4 +1,4 @@
-const CACHE_NAME = 'idea-erp-lite-shell-v1';
+const CACHE_NAME = 'idea-erp-lite-shell-v2';
 const SHELL = [
   './', './index.html', './app.css', './app.js', './site-config.js',
   './manifest.webmanifest', './area-statement.html', './assets/idea-logo.png',

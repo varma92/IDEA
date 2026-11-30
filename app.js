@@ -110,8 +110,12 @@
     const active = overview.filter(p => /active|ongoing/i.test(p.summary.project?.status || '')).length;
     const workerCount = overview.reduce((sum,p) => sum + p.todayWorkers, 0);
     const expense = overview.reduce((sum,p) => sum + p.todayExpense, 0);
+    const hour = Number(new Intl.DateTimeFormat('en-IN', { timeZone:'Asia/Kolkata', hour:'2-digit', hourCycle:'h23' }).format(new Date()));
+    const greeting = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+    const displayName = state.user.displayName || state.user.username || 'there';
     content.innerHTML = `${pageHeader('Today’s Summary', `Project activity · ${today}`, `<button class="button outline" data-action="refresh-dashboard">↻ Refresh</button><button class="button primary" data-action="new-report">＋ New report</button>`)}
-      <section class="grid metrics"><article class="metric"><span>ACTIVE PROJECTS</span><strong>${active}</strong></article><article class="metric"><span>WORKFORCE TODAY</span><strong>${workerCount.toLocaleString('en-IN')}</strong></article><article class="metric"><span>EXPENSE TODAY</span><strong>${money(expense)}</strong></article></section>
+      <section class="welcome-banner"><div><span class="welcome-kicker">YOUR SITE OPERATIONS</span><h2>${greeting}, ${escapeHtml(displayName.split(' ')[0])}</h2><p>Here’s the latest activity across your assigned projects.</p></div><div class="welcome-art" aria-hidden="true"><span></span><i></i><b></b></div></section>
+      <section class="grid metrics"><article class="metric metric-projects"><span>ACTIVE PROJECTS</span><strong>${active}</strong><small>Across your portfolio</small></article><article class="metric metric-workforce"><span>WORKFORCE TODAY</span><strong>${workerCount.toLocaleString('en-IN')}</strong><small>People on site</small></article><article class="metric metric-expense"><span>EXPENSE TODAY</span><strong>${money(expense)}</strong><small>Workforce + materials</small></article></section>
       <section class="card"><div class="card-head"><h2>Projects</h2><span class="tag">${overview.length} total</span></div>${overview.length ? `<div class="project-grid">${overview.map(project => `<article class="project-card" data-action="open-summary" data-project="${escapeHtml(project.id)}"><h3>${escapeHtml(project.name)}</h3><p>${escapeHtml(project.summary.project?.client || 'Client not specified')} · ${escapeHtml(project.summary.project?.location || 'Location not specified')}</p><div class="project-stats"><span>STATUS<b>${escapeHtml(project.summary.project?.status || '—')}</b></span><span>WORKFORCE<b>${money(project.workforceTotal)}</b></span><span>MATERIALS<b>${money(project.materialTotal)}</b></span></div><div class="progress"><i style="width:${Math.min(100, Math.max(0, number(project.summary.project?.progress)))}%"></i></div><div class="row-actions"><button class="button small outline" data-action="open-report" data-project="${escapeHtml(project.id)}">Daily report</button><button class="button small outline" data-action="open-tasks" data-project="${escapeHtml(project.id)}">Tasks</button></div></article>`).join('')}</div>` : `<div class="empty-state"><b>No projects available</b>There are no projects assigned to this account.</div>`}</section>`;
   }
 
@@ -363,6 +367,23 @@
   async function submitLedger(){const d=formDataJson($('#modalBody'));const r=await post({action:'saveLedgerEntry',projectId:state.summaryProject,...d});if(!r.success)throw new Error(r.message);modal.close();toast(r.message||'Ledger entry saved');renderSummaries();}
 
   $('#reportProject').addEventListener('change',()=>{});
+  function updateConnectivity() {
+    const online = navigator.onLine;
+    $('#connectivityDot').classList.toggle('offline', !online);
+    $('#connectivityLabel').textContent = online ? 'Online · ERP service' : 'Offline · app shell available';
+  }
+  window.addEventListener('online', updateConnectivity);
+  window.addEventListener('offline', updateConnectivity);
+  updateConnectivity();
+  let installPrompt = null;
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault(); installPrompt = event; $('#installButton').hidden = false;
+  });
+  $('#installButton').addEventListener('click', async () => {
+    if (!installPrompt) return;
+    installPrompt.prompt(); await installPrompt.userChoice; installPrompt = null; $('#installButton').hidden = true;
+  });
+  window.addEventListener('appinstalled', () => { $('#installButton').hidden = true; toast('IDEA ERP Lite installed.'); });
   setInterval(()=>{if(state.token&&!sessionValid())expireSession();},15000);
   if ('serviceWorker' in navigator) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
   if (sessionValid()) showApplication(); else showLogin('');
